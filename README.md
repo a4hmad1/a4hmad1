@@ -14,7 +14,6 @@
 <p align="center">
   <a href="https://committers.top/kurdistan"><img src="https://user-badge.committers.top/kurdistan/a4hmad1.svg" alt="Ahmad's Kurdistan ranking — public commits" /></a>
   &nbsp;
-  <a href="https://committers.top/kurdistan_private"><img src="https://user-badge.committers.top/kurdistan_private/a4hmad1.svg" alt="Ahmad's Kurdistan ranking — all contributions" /></a>
 </p>
 <p align="center"><a href="https://committers.top/kurdistan">Public commits leaderboard ↗</a> &nbsp; / &nbsp; <a href="https://committers.top/kurdistan_private">All contributions leaderboard ↗</a></p>
 
